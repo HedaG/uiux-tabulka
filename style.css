@@ -1,0 +1,28 @@
+img {
+  max-width: 50%;
+}
+
+tbody {
+  color: blue;
+}
+
+table {
+  border-spacing: 0;
+  border: 1px rgb(0, 0, 0);
+}
+
+tbody th {
+  color: black;
+  border: 2px rgb(0, 0, 0);
+  padding: 0.5rem;
+}
+
+td {
+  border: 2px rgb(0, 0, 0);
+  padding: 0.5rem;
+}
+
+tr {
+  border: 2px saddlebrown;
+  padding: 0.5rem;
+}
